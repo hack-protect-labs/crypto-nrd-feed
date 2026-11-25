@@ -2,8 +2,8 @@
 # Feed Name: Crypto NRD Threat Feed
 # Maintainer: HackProtect Labs (@HackProtectLabs)
 # Classification: TLP:CLEAR
-# Last Updated: 2026-11-24 12:09:12 UTC
-# Total Active Domains: 15719
+# Last Updated: 2026-11-25 10:58:42 UTC
+# Total Active Domains: 15771
 # Repository: https://github.com/HackProtect-Labs/crypto-nrd-feed
 # Detection Model: Multi-Vector CTI Scoring (Typosquat + Homoglyphs + Combosquat + TLD Scoring)
 # Retention: Historical accumulation enabled (strictly append-only).
@@ -66,6 +66,7 @@
 17suinushengaishang37sux3.cn
 18-sui.app
 1818phantom.com
+188124coinbase.com
 1883pusulabet.com
 188racingconsulting.com
 18sui.baby
@@ -198,6 +199,7 @@
 3dsuijixuanhao9c.casa
 3er-consulting.com
 3estrellasconsultoria.com
+3guysinsulation.com
 3konsulenter.dk
 3lilbirdsfinancialconsulting.com
 3m0kxf.top
@@ -287,6 +289,7 @@
 6y6ysul.com
 711094coinbase.com
 725624-binance.com
+743925kraken.com
 748324-ledger.com
 765987coinbase.com
 77231-kraken.com
@@ -343,6 +346,7 @@
 98yasuigcqw.monster
 993829coinbase.com
 99dgsul.com
+99suite.app
 99tsul.com
 9buy9consultants.in
 9grabbyq.cfd
@@ -1125,6 +1129,7 @@ baisui5858.com
 baisuitech.top
 bakeconsultants.xyz
 bakeryairdrop.xyz
+bakuretsu123.com
 balanceclaim.xyz
 balancedlifeledger.xyz
 baldwinboyleconsulting.xyz
@@ -1184,6 +1189,7 @@ battleairdrops.xyz
 battleclaims.xyz
 battlesethereum.xyz
 baublebaronline.shop
+bay6-consulting.com
 bayconsulting.shop
 bayconsultingtt.site
 bayouclaimfound.shop
@@ -1327,7 +1333,10 @@ bitcoinhyperclaim.live
 bitcoinissuing.xyz
 bitcoinsuicide.xyz
 bitcoinsuitable.xyz
+bitget-e.cloud
 bitget-service-support.com
+bitget-t.cloud
+bitget-w.cloud
 bitget-web3.cc
 bitget-web3.cloud
 bitget-zh.cc
@@ -1341,6 +1350,7 @@ bitgetnetwork.top
 bitgetservicesupport.app
 bitgetsupportservice.com
 bitgetwallet-web3.xyz
+bitgetwallet.click
 bitgetweb3jp.com
 bitpicksclaim.xyz
 bizaiconsulting.online
@@ -1497,6 +1507,7 @@ bridgesysconsulting.com
 bridgeupconsulting.dev
 bridgewayconsultingllc.com
 bridgeworksconsultingltd.com
+bridgfordconsultancy.com
 brightbridgeinclusiveconsulting.info
 brightcourseeducation.online
 brightpulseed.shop
@@ -1551,6 +1562,7 @@ buildagamrwvrpacghosttchotchkeywmaterialworldrugsyncedprbox.space
 buildingconvenienceconsultants.online
 bulwarksledger.xyz
 buriedethereum.xyz
+burnsync.cloud
 burrawongconsulting.site
 burstpassword.xyz
 businessconsulting.top
@@ -1952,6 +1964,7 @@ claimhomework.xyz
 claimhub.space
 claimhutanku.space
 claiming-jito.network
+claiming-sui.app
 claiming-wormhole.xyz
 claimingalpha.xyz
 claimingasset.xyz
@@ -2039,6 +2052,7 @@ claimswriting.xyz
 claimtariff.xyz
 claimtaxpulse.xyz
 claimtaxsignal.xyz
+claimtechtakesnft-hp.com
 claimthisidea.xyz
 claimthisoffer.shop
 claimtofame.live
@@ -2304,6 +2318,7 @@ consultabr.site
 consultabrasil.shop
 consultacertificacaxbr.shop
 consultaconfiavel.shop
+consultadebeneficio.cloud
 consultadeopcoes.site
 consultadevalor.online
 consultadevaloresatual.shop
@@ -2359,6 +2374,7 @@ consultantsclub.xyz
 consultantscro.xyz
 consultantsdrip.xyz
 consultantself.xyz
+consultantsforsecurity.com
 consultantsgai.xyz
 consultantshop.xyz
 consultantsinfo.xyz
@@ -2671,6 +2687,7 @@ crypto-auth845.com
 crypto-casino-bonus-sites.co.uk
 crypto-casino-bonussen.nl
 crypto-connect.net
+crypto-ledger.app
 crypto-nodes.xyz
 crypto-okx.com
 crypto-rewards.de
@@ -3324,6 +3341,7 @@ ertepenyasultan.online
 ertpehsultan88.top
 ervaris-luckycoin.click
 escalusairdrop.xyz
+esconsulting.cloud
 escrowconsulting.xyz
 esl-claim-verify.cfd
 esl-claims-verify.cfd
@@ -3709,6 +3727,7 @@ findsconsultant.xyz
 finledger.sbs
 finnsolana.xyz
 finnsul-us.shop
+finsync.cloud
 firelight-claims.icu
 firelight-claims.xyz
 firmconsult.online
@@ -4311,6 +4330,7 @@ i0bic2sui4059nf.xyz
 i0kx721z.top
 i26uexh7fjhchrgdaemsu1d5oyq8cwiv.com
 i2ce-consulting.xyz
+i3zdsu1g.boats
 i4pconsulting.com
 i9fdconsultoriacontabil.com
 ic1sulmona-edu.it
@@ -4583,6 +4603,7 @@ joeconsulting.xyz
 jogconsultant.xyz
 jogconsultants.xyz
 johnnyseeds.sbs
+johnosullivan.click
 joinboxsuite.sbs
 joinconsultant.xyz
 joinllmauthorityindex.com
@@ -4796,6 +4817,7 @@ krakensupports.org
 krakentokenstudy.com
 krakenwallet.org
 krakenwalletseth.com
+krakenweb.click
 krakenx.top
 kriteriumconsultores.online
 ktdlsuio7.cc
@@ -5078,6 +5100,7 @@ legacyconsulion.live
 legacyrecoveryw.online
 legal-consulting-partners.site
 legalclaimintelligence.com
+legasync.cloud
 legconsultant.xyz
 legconsultants.xyz
 leiqunsuitidongnulakuoliu.shop
@@ -5161,6 +5184,7 @@ liveabundantconsulting.online
 livecasinodex.com
 livedrawhk4dreesult.com
 liveresults.shop
+livingexodus2-0.com
 livingledger.online
 livnixseed.xyz
 lizhisuli.top
@@ -5499,6 +5523,7 @@ metrohavensuites.site
 metroidethereum.xyz
 metroidledger.xyz
 mexc-mexc.cloud
+mexc-mocha.cloud
 mexc.monster
 mexcapps.shop
 mexcayzavqen.shop
@@ -5592,6 +5617,7 @@ mntconsultant.xyz
 mobasync.xyz
 mobilityconsulating.site
 mobilityresult.xyz
+mocha-mexc.cloud
 modelacclaimed.xyz
 modeles-suisse.site
 modelresulting.xyz
@@ -5652,6 +5678,7 @@ mozartairdrop.xyz
 mozartethereum.xyz
 mp7consulting.com
 mpronina71.ru
+mps-consultants.cloud
 mpseeds.shop
 mqklihhulkyci.online
 mrchronline.online
@@ -5898,6 +5925,7 @@ nova-sync.online
 novelsairdrop.xyz
 nowconsultant.xyz
 nowinsync.top
+nowjiasu168.blog
 nowonnusu119.co.kr
 npresultados.site
 ns2d0kxx.cyou
@@ -6070,6 +6098,7 @@ org-auth-swap-service-prod.cloud
 org-bridgeviawallet.sbs
 organicseoconsulatant.xyz
 orientethereum.xyz
+orionconsultoria.cloud
 ortizatsulodonu.site
 oryvewsync.online
 osmansultan.xyz
@@ -6325,6 +6354,9 @@ peroxy-disulfuric-acid.site
 perppassword.xyz
 perrylavergneconsultant.site
 persistledger.xyz
+personal-data-violation-lawsuits-kts.click
+personal-data-violation-lawsuits-nsu.click
+personal-data-violation-lawsuits-opx.click
 personalpursuit.xyz
 personalresults.xyz
 personalseeds.xyz
@@ -6998,6 +7030,7 @@ purposeairdrop.xyz
 purposefulbizconsults.sbs
 purseedit.xyz
 purseseed.xyz
+pursuing262.com
 pursuinghopecounselqz.online
 pursuingllm.xyz
 pursuingmanga.xyz
@@ -7133,6 +7166,7 @@ pyrosolana.site
 pysulabet5006.com
 pysulabet5023.com
 pythonclaim.xyz
+q1suuiof.boats
 q2-consulting.store
 q8consulting.com
 qbitsui.online
@@ -8298,6 +8332,7 @@ sisterethereum.xyz
 sisterstakeonrecoverymissionscharity.net
 sisterstakeonrecoverymissionscharity.org
 sisuiptv.shop
+sitebridgeconsulting.com
 sitesconsulting.xyz
 sitesuite.online
 siufeuu22su1hkj.icu
@@ -8394,6 +8429,7 @@ solairdrop.cc
 solana-agi.xyz
 solana-app.xyz
 solana-tool.xyz
+solana.cloud
 solana3dmodel.xyz
 solanaabundance.xyz
 solanaachiever.xyz
@@ -8995,6 +9031,7 @@ sui-generis.xyz
 sui-pepe.xyz
 sui388.site
 sui4d.xyz
+sui6zjjj.boats
 sui7tu.cn
 sui8hh.cn
 suiancrm.xyz
@@ -9019,6 +9056,7 @@ suidcan.online
 suidev.cloud
 suidexue.cn
 suidff.online
+suifegrnoirkrbk9487845fcjxf9.com
 suifeng.icu
 suifengz.top
 suigeneriswear.shop
@@ -9265,6 +9303,7 @@ sulanruajiongransen.shop
 sulap338.co
 sulap338pik.site
 sulap338pim.site
+sulap388.biz
 sulap77777.com
 sulap7779.com
 sulap777gacor.com
@@ -9501,6 +9540,12 @@ sultangaziescorts1.site
 sultangazieskort18.lol
 sultangazieskort19.lol
 sultangazieskort20.lol
+sultangeims.click
+sultangemeskz.buzz
+sultangemeskz.click
+sultangems.buzz
+sultangeyms.buzz
+sultangeymskz.click
 sultanhisarescortbir.xyz
 sultaniahotel.online
 sultanjp.xyz
@@ -9583,6 +9628,7 @@ sulvere.shop
 sulvexi.top
 sulvii.site
 sulyap.site
+sumansiconsultants.cloud
 summerrecovery.xyz
 summersuite.xyz
 summitairdrop.xyz
@@ -9676,6 +9722,7 @@ synccrm.site
 syncdataflow.xyz
 syncdataone.cloud
 syncdataset.xyz
+syncdatatech.cfd
 syncdatatechnology.online
 syncdesks.xyz
 syncdew.buzz
@@ -9749,6 +9796,7 @@ syncswao.xyz
 syncsword.xyz
 syncsync.top
 syncteam.shop
+synctechnology.cloud
 synctenant.xyz
 syncthank.xyz
 syncthis.online
@@ -10276,6 +10324,7 @@ v64resultat.se
 vacateethereum.xyz
 vacuuminsulatedbottle.online
 validbizconsults.sbs
+valorclaimsconsulting.com
 valoresemconsultageral.shop
 valoresemconsultaonline.shop
 valoresparaconsultabrbcb.shop
@@ -10422,6 +10471,7 @@ walletopsclaims.xyz
 walletreclaim.com
 walletrecover.xyz
 walletrewards.xyz
+wallets-bitget.app
 walletsecurity.dev
 walletsecurityalerts.com
 walletsecuritytips.com
@@ -10454,6 +10504,7 @@ weareseeds.shop
 weatherclaim.xyz
 weatheronline.shop
 web-okx.top
+web3-bitgetwalletapp.com
 web3-ledgerschains.live
 web3-okx.digital
 web3-sync1822.com
@@ -15590,6 +15641,7 @@ xn--zttu56k.top
 xn--zttx4t.top
 xn--zukunft-fr-alle-7vb.com
 xn--zukunftserklrung-6nb.de
+xn--zukunftsfhigkeit-3nb.com
 xn--zut400j.top
 xn--zuv1a.top
 xn--zuv87d.top
