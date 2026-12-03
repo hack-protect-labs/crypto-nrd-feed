@@ -2,8 +2,8 @@
 # Feed Name: Crypto NRD Threat Feed
 # Maintainer: HackProtect Labs (@HackProtectLabs)
 # Classification: TLP:CLEAR
-# Last Updated: 2026-12-01 18:51:31 UTC
-# Total Active Domains: 16496
+# Last Updated: 2026-12-03 00:02:57 UTC
+# Total Active Domains: 16643
 # Repository: https://github.com/HackProtect-Labs/crypto-nrd-feed
 # Detection Model: Multi-Vector CTI Scoring (Typosquat + Homoglyphs + Combosquat + TLD Scoring)
 # Retention: Historical accumulation enabled (strictly append-only).
@@ -38,6 +38,7 @@
 111yduasuid111.vip
 11thclass2026result.com.pk
 11thclassresult.net.pk
+121consulting.nl
 1231consultinggroup.com
 1234consulting.com
 123bronline.com
@@ -126,6 +127,7 @@
 24binodexx.com
 24coinbase.com
 24kconsulting.us
+24suichibowanghongderenshengzhongdian.site
 24sulfatonic.ru
 24sulkowice.pl
 24sync.online
@@ -277,6 +279,7 @@
 584392coinbase.com
 58sulou.com
 592307-trezor.com
+5amino1mqcapsules.com
 5dbridgeaconsulting.com
 5dconsult.ru
 5kyct9ty.top
@@ -326,6 +329,7 @@
 810200-kraken.com
 81falconconsulting.info
 81ggsul.com
+822suites.com
 838xsul.com
 839172-ledger.com
 842832coinbase.com
@@ -380,6 +384,7 @@
 a-sync.online
 a1clabresults.com
 a1coinbase.com
+a1consulting.xyz
 a1prconsultant.com
 a24consulting.jp
 a2a-ledger.ai
@@ -474,6 +479,7 @@ acclaimplaza.xyz
 acclaimprimary.xyz
 acclaimprinter.xyz
 acclaimpro.buzz
+acclaimquasar.shop
 acclaimrandom.xyz
 acclaimrank.xyz
 acclaimrating.xyz
@@ -528,6 +534,7 @@ actsconsultants.xyz
 acumenconsultingservices.click
 adamantethereum.xyz
 adapt2winconsulting.com
+adaptconsultingservices.click
 adaptiveairdrop.xyz
 adaptiveclaims.xyz
 adblockpassword.xyz
@@ -754,6 +761,7 @@ aisyncpulse.xyz
 aitriagesuite.xyz
 aiuseledger.site
 aiutilitysuite.xyz
+aivaluepursuit.shop
 aiwebprobybit.site
 aiworkersseed.xyz
 ajconsulting.online
@@ -766,6 +774,7 @@ akmsuite.online
 akselconsultant.online
 aksoilsuit.online
 akyccit.top
+akyceeia.top
 akysuleym.online
 alabasterledger.shop
 alarmexcel.xyz
@@ -778,6 +787,8 @@ albumsairdrop.xyz
 alconsulting.site
 alderconsult.cfd
 alderspurledger.link
+alderwickdigitalconsulting.xyz
+aledger.xyz
 aleopoolclaim.xyz
 alerthubclaim.xyz
 alexconsultant.xyz
@@ -908,6 +919,7 @@ apiledgerrail.xyz
 apiresults.xyz
 apisyncgate.work
 apisynclink.xyz
+apoloconsultoria.network
 app-aptos.site
 app-claimera.xyz
 app-trustwallet.at
@@ -944,6 +956,7 @@ apxconsultancy.online
 aquaconsulting.xyz
 aquariumledger.xyz
 aquasync.live
+aquasync.online
 ar1kraken.com
 arab-seed.fit
 arab-seed.live
@@ -957,6 +970,7 @@ arbitrumblock.xyz
 arbitrumdrone.xyz
 arbitrumfee.site
 arbitrumtimer.xyz
+arbseed.click
 arcadeairdrops.xyz
 arcconsultant.xyz
 archbrandingconsult.online
@@ -1179,6 +1193,7 @@ bakeconsultants.xyz
 bakeryairdrop.xyz
 bakuretsu123.com
 balanceclaim.xyz
+balancedbizconsultants.sbs
 balancedlifeledger.xyz
 baldwinboyleconsulting.xyz
 baldwinconsulting254.com
@@ -1277,6 +1292,7 @@ begunethereum.xyz
 behaveethereum.xyz
 behindethereum.xyz
 bejesuitcyra.click
+bekahconsulting.top
 bellingerclaims.online
 benchmarkresult.xyz
 bendconsultant.xyz
@@ -1347,6 +1363,7 @@ binancapp5.cn
 binance-1.com.cn
 binance-1.xyz
 binance-airdrop.xyz
+binance-disconnect.us
 binance-nodes.com
 binance-scan.xyz
 binance-security.global
@@ -1477,6 +1494,7 @@ bonanzaclaim.xyz
 bondsync.space
 bonesethereum.xyz
 bonus-crypto-senza-deposito.it
+bonuscheckwalletkeysafegatedefensewatchauthclubssl.xyz
 bonushedefi.com
 bonusuid.com
 bookaptos.xyz
@@ -1556,6 +1574,7 @@ bridgeconsulting.io
 bridgeconsultinggroup.in
 bridgecorp-consulting.com
 bridgeforgeconsultancy.com
+bridgelinkconsulstantsltd.info
 bridgepconsulting.com
 bridgepointconsultancy.net
 bridgepointweb3.com
@@ -1619,6 +1638,7 @@ budgetethereum.xyz
 budgetsaisuite.xyz
 buenasraicesconsultoria.online
 buffetsledger.xyz
+bugsuidae.shop
 buildagamrwvrpacghosttchotchkeywmaterialworldrugsyncedprbox.space
 buildingconvenienceconsultants.online
 bulwarksledger.xyz
@@ -1630,6 +1650,7 @@ burstpassword.xyz
 businessconsulting.top
 businessfundingledger.online
 businessimageconsulting.icu
+businesspriorityconsult.click
 businessresults.xyz
 businesssuits.xyz
 bustleairdrop.xyz
@@ -1668,6 +1689,7 @@ bzsul57l.com
 c-trustwallet.com
 c23a-consulting.fr
 c2cleadershipconsulting.net
+c2consultingadvisors.com
 c2kpvepvpkothairdropheliloot.work
 c360consulting.com
 c3kconsulting.com
@@ -1815,6 +1837,7 @@ causedethereum.xyz
 cavaliersledger.xyz
 cbdcconsultants.xyz
 cbdcresult.xyz
+cbdexodus.com
 cbdphantom.xyz
 cbdpolygon.xyz
 cbse10results2017.in
@@ -1951,6 +1974,7 @@ ckyc-self-provisioned-managed-service.click
 ckych.cc
 ckycrg4r.top
 cl5consulting.com
+clacledger.site
 claim-airdropstandx.live
 claim-appmande.xyz
 claim-ascendlaunch.xyz
@@ -1977,6 +2001,7 @@ claim-nodeops.xyz
 claim-nova.xyz
 claim-omni.xyz
 claim-packges.xyz
+claim-remittix.xyz
 claim-sharpen.xyz
 claim-shr.live
 claim-stake.net
@@ -2029,6 +2054,7 @@ claimedstable.xyz
 claimedwork.xyz
 claimera-live.xyz
 claimerasolana.xyz
+claimers.xyz
 claimexchanger.xyz
 claimfans.xyz
 claimfast.live
@@ -2057,6 +2083,7 @@ claimingstake.xyz
 claimingtrade.xyz
 claimintel.app
 claimliegeagents.top
+claimlink.click
 claimlisting.xyz
 claimlostfund.site
 claimmews.xyz
@@ -2175,6 +2202,7 @@ cleanerseed.xyz
 clearledger4you.com
 clearledgerco.top
 clearobjectiveconsultants.sbs
+clearpathbizconsultants.sbs
 clearpathbusinessconsulting.online
 clearpathclaims.online
 clearpathmanagementconsulting.space
@@ -2272,6 +2300,7 @@ coinbasewalletdelink.com
 coinbaseweb30.com
 coinbash.top
 coinchefclaim.xyz
+coinmalltokenpointcreditgatecorerichauthpaymentbuy.xyz
 coinsulist.xyz
 cokxe.xyz
 cokxl.buzz
@@ -2336,6 +2365,7 @@ conduitledger.xyz
 confectionersledger.site
 conferairdrop.xyz
 confidencebusinessconsult.click
+confidenceconsultants.click
 confidentledger.xyz
 congoconsultant.xyz
 congressairdrop.xyz
@@ -2367,6 +2397,7 @@ consulado-msz.site
 consulair.xyz
 consulatconnect.com
 consulate.live
+consulatesell.cfd
 consuldireta.click
 consule.shop
 consulenzahub24.com
@@ -2415,6 +2446,7 @@ consultadeopcoes.site
 consultadevalor.online
 consultadevaloresatual.shop
 consultadigital-info.online
+consultadomomento.online
 consultadomomento.xyz
 consultadvantagebiz.click
 consultaencomenda.site
@@ -2708,6 +2740,7 @@ cordialledger.xyz
 core7wellnessconsulting.com
 corechatclaim.xyz
 corecoverprotect.online
+corefocusbizconsulting.sbs
 coreleadconsult.online
 coresync.fit
 corevalincapsules.online
@@ -2732,6 +2765,7 @@ courseseed.xyz
 coursesledger.xyz
 cousinairdrop.xyz
 cowardethereum.xyz
+cozysuites.xyz
 cpsulasgourmet-vgb.shop
 cpuconsultants.xyz
 cq-consultant.online
@@ -2938,6 +2972,7 @@ datasetensuing.xyz
 datasetpursuit.xyz
 datasetsuites.xyz
 datasetsync.xyz
+datasynch.xyz
 datasyncmint.com
 datasyncpro.online
 datboisolana.xyz
@@ -3109,6 +3144,7 @@ dipoleairdrop.xyz
 directorairdrop.xyz
 directoryledger.xyz
 directpcoclaims.online
+directsuitebenefithubusa.online
 direitodefamiliarpfconsultoria.online
 disappearledger.xyz
 disclaimingclub.xyz
@@ -3221,6 +3257,7 @@ driveraisuite.xyz
 driverclaims.xyz
 driverseed.xyz
 drizzleairdrop.xyz
+drogariasultrapopular.online
 dronepassword.xyz
 dronerecovery.xyz
 drops-claim.icu
@@ -3467,6 +3504,7 @@ ertpehsultan88.top
 ervaris-luckycoin.click
 escalusairdrop.xyz
 esconsulting.cloud
+esconsultores360.com
 escrowconsulting.xyz
 esl-claim-verify.cfd
 esl-claims-verify.cfd
@@ -3669,12 +3707,14 @@ evolutionconsultinggroup.sbs
 evolveethereum.xyz
 evolvephantom.shop
 ewerledger.xyz
+ewpropertyconsultants.site
 exabet88sultan.com
 exact-cluster-suite.top
 examresult.cfd
 examresult.xyz
 examsync.xyz
 excavateledger.xyz
+excelbizconsultants.click
 excellenceinbusinessconsulting.sbs
 excelsethereum.xyz
 exceptethereum.xyz
@@ -3728,6 +3768,7 @@ extendpassword.xyz
 externairdrop.xyz
 extrapassword.xyz
 eyupsultanbayan.site
+eyupsultancekici.site
 eyupsultanescmerlin.live
 eyupsultanescortara.xyz
 eyupsultanescortbul.site
@@ -3926,6 +3967,7 @@ fortconsultants.xyz
 fortconsulting.xyz
 fortivexledger.top
 fortunarecovery.online
+fortuneconsultantshub.sbs
 fortuneledger.space
 forwardresults.xyz
 forwardthinkingconsulting.click
@@ -3999,6 +4041,7 @@ funnelrecovery.xyz
 furnisuite.cloud
 fusionresults.xyz
 fusuibo.xyz
+fusulina.live
 futonconsulting.xyz
 futrisul.shop
 future-seed.online
@@ -4029,6 +4072,8 @@ gamekeysync.online
 gamerconsulting.xyz
 gamesseed6.xyz
 gamesyncpets.xyz
+gangman19suidemeimeinanpengyouhuilailezenmeshuo.site
+gangmepaixiongduisui.shop
 ganja-consulting.xyz
 gansu160.com
 garagedoorrepairsecurity-widefieldco.com
@@ -4048,6 +4093,7 @@ gazeconsultants.xyz
 gc-consulente.online
 gccclaim.xyz
 gcm0kx1c.vip
+gdsuihongtoken.top
 geconsulting-securesafe.com
 geiangmiancengsuifanshei.shop
 geishaairdrop.xyz
@@ -4220,6 +4266,7 @@ growsuite360.com
 growthbridgeconsultants.com
 growthbridgeconsulting.co.za
 growthbridgepartnersboostresults.info
+growthcatalystconsul.click
 growthconsult.xyz
 growthconsultusa.shop
 grpsyncbrdgllcu.shop
@@ -4381,6 +4428,7 @@ hireravenseedr.click
 hiringhubconsultancy.shop
 hispanicairdrop.xyz
 hispanicledger.xyz
+hit4results.com
 hitam138sui.icu
 hivconsulting.xyz
 hjelmelandsuldalsosenserver.click
@@ -4483,6 +4531,7 @@ hypersuited.xyz
 hypersuites.xyz
 hyphantom.icu
 hypixelclaim.shop
+hzu5okx.cn
 i0bic2sui4059nf.xyz
 i0kkxf18.top
 i0kx721z.top
@@ -4564,6 +4613,7 @@ indosultan69link.com
 indosultan88-inasultan88aa.com
 indosultan88-inasultan88bb.com
 industriademoveissimosul.xyz
+industryleadersconsult.click
 infconsulta.online
 inferencesuits.xyz
 infinifi-airdrop.xyz
@@ -4638,6 +4688,7 @@ integralledger.xyz
 integrationvercelclaim.top
 integrativesystemsconsulting.online
 integrityconsultinggroup.click
+integrityconsultpros.click
 interveneledger.xyz
 interviewledger.xyz
 interviewsuite.xyz
@@ -4707,6 +4758,7 @@ itselfethereum.xyz
 iufdsuihfiuqwasopdsoii.xyz
 ivoryconsulting.fit
 iwi-wsuigt.icu
+iwshipuniswapt.sbs
 j2lconsulting.com
 j2ty0kxa.top
 j3complianceconsulting.com
@@ -4847,6 +4899,7 @@ kapinizakadaronlinesizlericin.sbs
 kapsul4dalternatif.com
 kapsul8.store
 kapsulab.online
+kapsulkipodreka.shop
 karegaronline.site
 karoshiethereum.xyz
 kaspaconsultant.xyz
@@ -5095,6 +5148,7 @@ kyssolana.xyz
 kyyc.shop
 l0moaqwsul.lol
 l0n0ssuites.site
+l4consultoria.com
 lab-airdrop.xyz
 labairdrop.xyz
 labclaimsgrid.xyz
@@ -5229,6 +5283,7 @@ ledgerfans.xyz
 ledgerfi.xyz
 ledgerfinch.online
 ledgerfirmware-update.com
+ledgerfirmware.online
 ledgergazette24.com
 ledgergenerator.xyz
 ledgerharbor.online
@@ -5252,6 +5307,7 @@ ledgeroriel-ai.live
 ledgeroriel-greece.top
 ledgeroriel-official.vip
 ledgeroriel-uk.online
+ledgeroriel.cfd
 ledgeroriel.online
 ledgeroriel.sbs
 ledgerorielinvestmentplatform.live
@@ -5285,6 +5341,7 @@ ledgertaxlens.xyz
 ledgerteachers.xyz
 ledgertribute.xyz
 ledgertrustless.xyz
+ledgervault-blockchainstudio.org
 ledgervault.cloud
 ledgerverse.xyz
 ledgervietnam.xyz
@@ -5346,6 +5403,7 @@ licaisuijiss.cfd
 licenseedtech.xyz
 licitasync.online
 lieconsultant.xyz
+life-recovery-support.online
 lifeconsultant.xyz
 lifeledger2.com
 lifetimeledger.xyz
@@ -5477,6 +5535,7 @@ lubobieliaozuansui.shop
 lucasconsultor.click
 luckclaim.click
 luckclaim.xyz
+luckybearonline.top
 luckycar.shop
 luckycardex.com
 luckycash.click
@@ -6025,6 +6084,7 @@ nationledger.online
 naturalisyncx.site
 naturesethereum.xyz
 navalconsultant.xyz
+naveronline.click
 naviconsultants.xyz
 navigatorsuite.xyz
 navinconsultpo.online
@@ -6076,6 +6136,7 @@ nexodus.top
 nexsync.shop
 nexsync.site
 nextconsulting.shop
+nextkassulalphacondbs.online
 nextseed-manga.online
 nexusbridgeconsultency.com
 nexusconsulting.cloud
@@ -6248,6 +6309,7 @@ oceanledgerq.site
 oculusconsulting.site
 odds-consultant.xyz
 odds-consulting.xyz
+oddskraken.online
 odosolana.xyz
 offerpassword.xyz
 offerrecovery.xyz
@@ -6343,6 +6405,7 @@ opensuits.xyz
 operatorphrase.xyz
 operatorsledger.xyz
 operatorsullen.xyz
+opi-green-chagaun-sul.online
 opinionresult.xyz
 opinionseed.xyz
 opnodefinance.xyz
@@ -6389,6 +6452,7 @@ orientethereum.xyz
 orionconsultoria.cloud
 ortizatsulodonu.site
 orvexalunesync.click
+orvexo-syncrony.click
 orxenzaconsulting.online
 oryvewsync.online
 osmansultan.xyz
@@ -6581,6 +6645,7 @@ pathconsultants.xyz
 pathgoldconsulting.click
 pathledger.cfd
 pathwayairdrop.xyz
+pathwayconsultadvisors.click
 pathwaytosuccessconsult.sbs
 patientaisuite.xyz
 patientssuite.xyz
@@ -6613,6 +6678,7 @@ pedexconsult.com
 pedrosaconsultoriasst.online
 peekconsultants.xyz
 peerconsulting.xyz
+pegadaambientalconsultoria.online
 pelicandesignconsulting.online
 pembekapsul.online
 pembekapsul.site
@@ -6663,6 +6729,7 @@ pfconsulting.shop
 pfpconsulting.xyz
 pfpsuites.xyz
 pgslotairdrop.xyz
+phantom-cheats.xyz
 phantom-xxx.online
 phantom333abh.com
 phantom4k.com
@@ -6800,6 +6867,7 @@ pictureresults.xyz
 piden-solana.xyz
 piegephantom.online
 pierinesync.click
+pillarconsultingco.sbs
 pillconsultants.xyz
 pin-up-casino-suiw8.top
 pin-up-casino-sulv2.top
@@ -6808,6 +6876,7 @@ pin7consulting.com
 pinehollowledger.top
 pinledger.xyz
 pinnacleconsulting.click
+pinnacleconsultingfirm.sbs
 pinnacleconsultpartners.sbs
 pinoylottoresults.vip
 pintusule.fit
@@ -7154,6 +7223,7 @@ precision-tuning-suite.xyz
 precisionconsultingteam.click
 precisionexpertsconsulting.sbs
 precisionledger.xyz
+precisionvalueconsulting.sbs
 predatorairdrop.xyz
 predictaiconsult.click
 predictiveairdrop.xyz
@@ -7161,6 +7231,7 @@ predictivesolana.xyz
 predictivesyncexchange.xyz
 predictivethereum.xyz
 preferethereum.xyz
+preferredbizconsults.click
 prelicenseedexpress.com
 premierconsultingservices.sbs
 premiereairdrop.xyz
@@ -7187,6 +7258,7 @@ preserveledger.xyz
 presidentledger.xyz
 prestigeairdrop.xyz
 prestigeconsultbiz.click
+prestigiousconsult.click
 prestoprotoonline.shop
 pretendairdrop.xyz
 pretendethereum.xyz
@@ -7222,6 +7294,7 @@ proclaimjustice.online
 proconsultexpert.sbs
 proconsulting.top
 proconsultingexperts.sbs
+proconsultinggroup.sbs
 prodigyairdrop.xyz
 productresults.site
 professionalvalueconsulting.sbs
@@ -7305,6 +7378,7 @@ protonvpn.buzz
 protonx50.my
 provideethereum.xyz
 proximityledger.xyz
+prudentaiconsultant.shop
 psconsulting.shop
 psui.cc
 psuiv.cfd
@@ -7328,6 +7402,7 @@ pulseedge.top
 pulseledger6.com
 pulseledger9.com
 pulsosocialconsultora.online
+pumpkinseeds.shop
 punchconsultant.xyz
 punksairdrops.xyz
 pupilconsultant.xyz
@@ -7645,6 +7720,7 @@ reclaimyourlife.xyz
 reclaimyourself.online
 reconnectstakes.xyz
 recover-data.xyz
+recover-sigin.click
 recoverasset.xyz
 recovercreator.xyz
 recovereddefi.xyz
@@ -7742,6 +7818,7 @@ refugeairdrop.xyz
 refugeethereum.xyz
 registrycapsule.xyz
 regulatoryrecovery.online
+reitsma-groningen.live
 relaxairdrops.xyz
 relaxseed.xyz
 relayconsultant.xyz
@@ -7788,6 +7865,7 @@ resembleairdrop.xyz
 reserveclaim.xyz
 resetmypassword.online
 resisync.online
+resolve.live
 resolve2gethere.live
 resolveai.cc
 resolveairdrop.xyz
@@ -8344,6 +8422,7 @@ seedadmin.xyz
 seedaemail.shop
 seedaipt.top
 seedanalytics.shop
+seedandsellzw.site
 seedandstoneart.site
 seedandsweat.space
 seedandwillow.online
@@ -8738,6 +8817,7 @@ skycjick.click
 skyclock.xyz
 skycloude.eu.cc
 skyclub66.vip
+skycluster.xyz
 skycold.xyz
 skycollinearconsultancy.in
 skycominfotech.online
@@ -9176,6 +9256,7 @@ solclaimreward.xyz
 soldejaneiroonline.shop
 solidconsulting.xyz
 solidfoundationconsulting.sbs
+solidgroundbizconsulting.sbs
 solidityclaim.xyz
 solidityresult.xyz
 sollana-gear.shop
@@ -9354,7 +9435,9 @@ storiesairdrop.xyz
 stormwaterconsulting.xyz
 storyairdrops.xyz
 storypassword.xyz
+stpetesuite.online
 strainethereum.xyz
+strategicadvantageconsulting.sbs
 strategicconsultvision.sbs
 strategicfocusedconsultingllc.buzz
 strategicledger.xyz
@@ -9402,6 +9485,7 @@ subscribeledger.xyz
 subscriberkyc.link
 subsultvexaty.click
 subsurfacerecovery.online
+successfocusconsult.click
 successfocusconsulting.sbs
 successpassword.xyz
 suchuansuibiecanhuapa.cfd
@@ -9417,9 +9501,11 @@ sui4d.xyz
 sui6zjjj.boats
 sui7tu.cn
 sui8hh.cn
+sui99.xyz
 suiancrm.xyz
 suibases.xyz
 suibian.cfd
+suibianmm.xyz
 suibianyou.top
 suiblock.xyz
 suiblow.xyz
@@ -9482,6 +9568,8 @@ suiri.space
 suirock.xyz
 suiruayuanmaozoupo.cfd
 suirui.xyz
+suiseed.com
+suisengfeinianghecen.shop
 suishenzhangben.xyz
 suishoulixu.click
 suishoulove.top
@@ -9922,11 +10010,13 @@ sultanbet99.net
 sultanbetcasino.live
 sultanbettv103.live
 sultanbettv105.live
+sultanbeyli-escort6.lol
 sultanbeyliescortara.xyz
 sultanbeyliescortara1.site
 sultanbeyliescortonayli.xyz
 sultanbeyliescortone.xyz
 sultanbeylipetshop.online
+sultanbonusu.com
 sultancasino2.com
 sultancuanone.shop
 sultandagiescortrandevu.xyz
@@ -10076,6 +10166,7 @@ supportersdex.xyz
 supportmeridextransit.com
 supportnftart.xyz
 supportpassword.xyz
+supportpasswordcheck.sbs
 supportpasswordlogin.sbs
 supportpasswordportal.sbs
 supportphantomwallet.com
@@ -10217,6 +10308,7 @@ syncsessionarysuite.info
 syncset.online
 syncsmp.cc
 syncsmp.site
+syncsolite.xyz
 syncspace.site
 syncstores.shop
 syncswao.xyz
@@ -10234,6 +10326,7 @@ syncvrmedical.top
 syncwagmi.xyz
 syncwap.xyz
 syncwash.online
+syncwave.click
 syncwavesolutions.online
 syncwife.xyz
 syncwit.sbs
@@ -10267,6 +10360,7 @@ tangleairdrop.xyz
 tankconsultant.xyz
 taorminasuites.online
 tapeledger.shop
+targetedbizconsultancy.sbs
 targetresults.xyz
 tarimpusulasi41.com.tr
 taskresolver.xyz
@@ -10287,6 +10381,7 @@ teachersledger.xyz
 teachesledger.xyz
 team-synced.shop
 teameseed.xyz
+teamscalendarsynchronization.online
 teamsync.to
 teamtrustwallet.com
 techconsultants.xyz
@@ -10544,6 +10639,7 @@ truckbulbclaim.shop
 trucksairdrop.xyz
 truelex-consult.online
 truenorthconsulting.space
+truenorthconsultingpro.sbs
 truepornseed.xyz
 trueseed.xyz
 trueseedgo.online
@@ -10606,6 +10702,7 @@ trustwalllet.online
 trustwalllet.sbs
 trustworthybizconsults.sbs
 trustworthyconsultants.click
+trustworthyconsultingsolutions.sbs
 truthledger.site
 truthsync.online
 tryasdiessuizmanroun.sbs
@@ -10696,6 +10793,7 @@ uniswapquiz.com
 uniswaps-apps.io
 uniswaps.at
 uniswaps.fun
+uniswaps.sbs
 uniswaps.to
 unitconsulting.xyz
 unitedexpertsconsulting.online
@@ -10872,6 +10970,7 @@ virusrecovery.xyz
 vishvashybridseeds.shop
 visionacclaim.xyz
 visionaryconsultbiz.click
+visionaryconsultingservices.sbs
 visionarysolutionconsultants.sbs
 visioncapsule.xyz
 visionconsul.xyz
@@ -10996,6 +11095,7 @@ websuite.xyz
 websule.shop
 websyncmint.com
 webwedoconsulting.cloud
+webwithresults.click
 weddingairdrop.xyz
 weeklyairdrops.xyz
 weficointegradulevorssync.xyz
@@ -11079,6 +11179,7 @@ writerrecovery.xyz
 writersairdrop.xyz
 writingpolygon.xyz
 wskconsultoria.online
+wsuiqh7l.top
 wuffsolana.xyz
 wumykyc.top
 wutsui.xyz
@@ -11096,6 +11197,7 @@ xclaimdrops.xyz
 xcokx8ca.lol
 xeemconsultancy.online
 xelesuite.top
+xiabanshenfengmande50suinvrenchuanshenmehao.site
 xiaolaqisuijunhoubeiqianjiaowanchong1.org.cn
 xiaosuidawang.xyz
 xiaosuisefuziwengdu.shop
@@ -11274,6 +11376,7 @@ xn--0etz7j.top
 xn--0g5a.top
 xn--0hq33d1za045ak4cp3elreq66a.top
 xn--0iv05y.top
+xn--0iv376b.top
 xn--0ix082b.top
 xn--0ixs2u.top
 xn--0jsv32d.top
@@ -11360,6 +11463,7 @@ xn--12clid7bi2afk3dcse7a0a1b6c1cmos3m0nlav3g.space
 xn--12cm7bd9ayacddb5b6hqadc12b.online
 xn--12cn9do1hb1f.site
 xn--12cnq0cacnswjv8evffb3c2bk61ac.online
+xn--12cqm4anm9i1b8a8aej.xyz
 xn--12cx9abgdykqjj2cs0jjb6bdhg1d3j0hcg.online
 xn--12wr06b.top
 xn--13-jlc6c9a8a.site
@@ -11397,6 +11501,7 @@ xn--15qj659t8gj7qg.site
 xn--15qp5dx0kk7crv7dj1m.cc
 xn--15qp75fi0a15y.shop
 xn--15qr2q97q658a.site
+xn--15qr38brglc0c.click
 xn--15qx9k886bqel.cc
 xn--15qy6p9d451igpl.xyz
 xn--15t210c.top
@@ -11757,6 +11862,7 @@ xn--3d1az0u6rdyte.top
 xn--3di.to
 xn--3dia.to
 xn--3dsw9hh27ba.cc
+xn--3dvr-ou2g57k.top
 xn--3e0b136bfran0eqy1a1ha.online
 xn--3e0b136bfran0eqy1a1ha.shop
 xn--3e0b136bfrao30cse6c.site
@@ -11919,6 +12025,7 @@ xn--3zwy25f.vip
 xn--4-5lb.to
 xn--40jp-453c5f1c8793a6jh.xyz
 xn--40tw24i.top
+xn--40x.top
 xn--41tr83j.top
 xn--42-rh9dl65f9h4a.vip
 xn--42c1det1a.online
@@ -12119,6 +12226,7 @@ xn--5rt707k.cc
 xn--5rtn43d.shop
 xn--5rtq32d.vip
 xn--5rtr0a.top
+xn--5rtr29a.top
 xn--5rtr2pjma.xyz
 xn--5rty7b.cc
 xn--5rtz2c.cc
@@ -12205,6 +12313,7 @@ xn--6frw1skys02m56cf2ml9i.xyz
 xn--6iq628eifi.site
 xn--6iqqd5720a.cc
 xn--6jww1dq94d.site
+xn--6kq743b.xyz
 xn--6kqsg.top
 xn--6kr270c.top
 xn--6kr28k0gz4eq33b7r1e.site
@@ -12212,9 +12321,12 @@ xn--6kr28kd3zz2q.top
 xn--6kr484b.top
 xn--6kr610i.top
 xn--6kr65fn5eec209dtw5e.xyz
+xn--6kr66gvsecu7d.top
 xn--6kr68k96bt78i.top
 xn--6kr68kj7b7y5h.top
 xn--6kr759cdvwz6h.top
+xn--6kr88p1hx51g.top
+xn--6kr88pbi170s.top
 xn--6kro03n.icu
 xn--6kro9v.cc
 xn--6krop.top
@@ -12289,6 +12401,7 @@ xn--72ca6fb4c3ce9dtd.cc
 xn--72cceg5bam4goi2bg5ai6byewb3e7gpb1isa5f.site
 xn--72cceg5cya3cnh8ag1abi6byewb3e7gpb1isa5f.space
 xn--72cceg5eybs0agvbi0b4dtb5dzg8a8hqa9e.site
+xn--72ccp5fh3hd7g4c.xyz
 xn--72czafau0go0dxk4a1dhy.live
 xn--72czbawn3i1b1dydua7dub.cc
 xn--72rqf.top
@@ -12350,6 +12463,7 @@ xn--7iq522e.top
 xn--7iqu94au1ct6y.cc
 xn--7jwn5d.cc
 xn--7jwp6n.top
+xn--7ks36frt4avff5a.top
 xn--7ksv4g3v9b.online
 xn--7ksv83d.top
 xn--7l0a15v.top
@@ -12710,6 +12824,7 @@ xn--90azbfn.shop
 xn--90w0h987b.site
 xn--90w0hl37f.top
 xn--90w397a.cc
+xn--90w83r.top
 xn--90wr74e.top
 xn--90ws38h.top
 xn--90y.top
@@ -12787,7 +12902,9 @@ xn--9iqw7kwfq40ac8pa.site
 xn--9iqz88ffmd1tc.icu
 xn--9iqz88ffmd1tc.shop
 xn--9iqz88ffmd1tc.xyz
+xn--9kq018e.online
 xn--9kq023b.cc
+xn--9kq060d.cc
 xn--9kq08tu5n.vip
 xn--9kq106q.cc
 xn--9kq183f.cc
@@ -12908,6 +13025,7 @@ xn--ai-ms3di55m.top
 xn--ai-mv2c099w.top
 xn--ai-pe1dya278a4w8bpy8c.online
 xn--ai-q38cy47q.shop
+xn--ai-qw2c8yx02dwylxizjyu.click
 xn--ai-qw2c8yx02dwylxizjyu.space
 xn--ai-s44fz37a.work
 xn--ai-sv2cs38z.top
@@ -12930,6 +13048,7 @@ xn--an-uc1d.top
 xn--andr-epa.online
 xn--ann-1na.network
 xn--aosoiidria-y4ar5c.online
+xn--aplicaes-x0a4l.online
 xn--app-0c2eo12g.top
 xn--app-3v4fx35a.vip
 xn--app-4u0i312cghs.work
@@ -13082,6 +13201,7 @@ xn--bjqs06q.ws
 xn--blksteconsulting-lzb.de
 xn--blq003o.icu
 xn--blqv62ajsah03axuque.site
+xn--blqx27blvdrx6a.top
 xn--bn1b82m7xeba53i15lmsfx7byu4c.shop
 xn--bn1bo59aupfnqekpd.shop
 xn--bnkskivor-v2a.online
@@ -13446,8 +13566,10 @@ xn--e1allji.site
 xn--e1anog9b.online
 xn--e1aqcg.online
 xn--e1aramddi.site
+xn--e1avhdpk.online
 xn--e1aybc.space
 xn--e1qv69k.top
+xn--e3cat0cj3dlye5b.xyz
 xn--e3cnavdh7av8aza7ejeqb3cyc8sc.online
 xn--e4ra.top
 xn--e5h1510o.to
@@ -13461,10 +13583,12 @@ xn--e6qy4vpkaugk20hrpbx7n.site
 xn--e77hgb.to
 xn--e8t418b.top
 xn--e9q734a.top
+xn--e9qy49bfwe4qb80hyn4a2s8a.top
 xn--ebr11q.top
 xn--ebr125a.top
 xn--ebr27ohy9a.cc
 xn--ebr929b.top
+xn--ebr976cygd5s0azulx31a.top
 xn--ebrp58bpgg.site
 xn--ebru28f.top
 xn--ecka2dg1m0at1bykc6h.monster
@@ -13598,6 +13722,7 @@ xn--f98h.to
 xn--f9jxa9dc1cbj.xyz
 xn--f9z.cc
 xn--f9z.top
+xn--faasuaparte-n9a.online
 xn--fabrikrskan-wfb.online
 xn--faebook-ozb.site
 xn--fc-op6i58t.shop
@@ -13762,6 +13887,7 @@ xn--fjqu2stwci34akv7bedb.cc
 xn--fjqu72d0kr.cc
 xn--fjqv6xqa6459a.cc
 xn--fjqv8zrkp.online
+xn--fjqw59j.top
 xn--fjqx6l3vfqt0c.top
 xn--fjqy0lg1fvye6m8fqpl.xyz
 xn--fjqy0lta142cvtb56l.vip
@@ -13845,6 +13971,7 @@ xn--glckstreffer-elb.online
 xn--glr221n.top
 xn--gmq15ap4eb01a.cc
 xn--gmq262b13mnjf.top
+xn--gmq343f.xyz
 xn--gmq39dwv0e.cc
 xn--gmq502a5kcerkmzidnmoyd.top
 xn--gmq502ar4bm7bu5l8ukk4n.top
@@ -13955,6 +14082,7 @@ xn--h7to17h.top
 xn--h7tp8h.cc
 xn--h7tq77c.top
 xn--h7tup.top
+xn--h7tva.top
 xn--h7yt2a.top
 xn--h9qt04g.top
 xn--h9qt72c.top
@@ -14096,6 +14224,7 @@ xn--iiqp45mgybrsw.top
 xn--iizy23c.top
 xn--imagic-i50d.to
 xn--imalibu-y98d.to
+xn--imobiliriosdeimveis-wub00b.monster
 xn--importao-xza3b.shop
 xn--impriolife-d7a.online
 xn--imy898c.cc
@@ -14164,6 +14293,7 @@ xn--je3a.top
 xn--jeyp1xprt.top
 xn--jgu445g.top
 xn--jgu69m969a.xyz
+xn--jguy89awrwi3c.top
 xn--jgy962a.cc
 xn--jh-4y0jx7x81s.shop
 xn--jh1as32a.top
@@ -14352,6 +14482,7 @@ xn--kpr97vexaf53l.vip
 xn--kpr97vf4fv17b.xyz
 xn--kpr97vl7ff32a.cc
 xn--kpr97vn38b8vh.vip
+xn--kprp5ugmaw2yvlzdsuiskr8l.xn--55qx5d
 xn--kprt5au4rfo1e.top
 xn--kprv4es8glya6yy36v.cc
 xn--kprv4es8glya6yy36v.vip
@@ -14849,6 +14980,7 @@ xn--nlq48i882ct3v.top
 xn--nlqaa425dbaab446bbabd698meae.online
 xn--nlqaaaaaaaaaaa249rbaabcdbacb431kbabdcbcbbcdbc6548beaedafc.shop
 xn--nlqu58l.top
+xn--nmqs85e.top
 xn--nmzs07b.top
 xn--nn0a.shop
 xn--nn8hrx.to
@@ -14909,6 +15041,7 @@ xn--o80b910a26eepc81il5g.icu
 xn--o80brsy4jfwgp0fjnbx0t7a698bbqw32jc2d.shop
 xn--o80bv1to3ck4f.shop
 xn--o80by95btyi.site
+xn--o80bzyi7nh6hbukn6gksh.xyz
 xn--o95b13k.shop
 xn--o9jza9dg.site
 xn--oasisintrieur-ihb.shop
@@ -14955,6 +15088,7 @@ xn--oir197b.top
 xn--oitzi.top
 xn--ok0b236b.shop
 xn--ok0b236b.site
+xn--ok0b65d42a497abvjn6gxup.xyz
 xn--ok0bk40a.site
 xn--ok0bp6enub36k65c4ylw7k3tn84kcue.xyz
 xn--ok0bp6eoub26k65cg1cj1kq8mw1t2pk.xyz
@@ -15055,6 +15189,7 @@ xn--pcks1ml272b4ba.xyz
 xn--pckva9ib1cxc1ck0576ktuwb.xyz
 xn--pckwbr3771ai6c13ttjqwxldg1fb4fhql.xyz
 xn--pcu.cc
+xn--pdr402i.top
 xn--pea.online
 xn--peaupeau-2ya.online
 xn--pequeoslazos-ehb.shop
@@ -15277,6 +15412,7 @@ xn--rgv647c.top
 xn--rhq22d73ip07e.vip
 xn--rhq35fz8oxrx.top
 xn--rhq388cz9l.cc
+xn--rhq48lw3yefh59lz4f.xyz
 xn--rhq53gp5ihrgj4r.site
 xn--rhq795fq8chrn.top
 xn--rhq8ov7fqrdlyil94btne.vip
@@ -15375,6 +15511,7 @@ xn--s0y678d.top
 xn--s0yw9u.top
 xn--s1r373dfo6a.icu
 xn--s1rs1ma009m.top
+xn--s1ru72b.cc
 xn--s1rw1x.top
 xn--s1rw76c.top
 xn--s39a8ph67a42au9l6ojvoc28bd48a18f8nh.shop
@@ -15466,6 +15603,7 @@ xn--stellamarislogstica-y1b.online
 xn--stgraving-k8a.online
 xn--strlink-iwa.link
 xn--su8h.to
+xn--sulifaliujsg-mbb.hu
 xn--suz.top
 xn--suzetteycsar-jeb.site
 xn--svtserialu-1nb.to
@@ -15717,6 +15855,7 @@ xn--v24a.top
 xn--v2t27m7za174a.top
 xn--v3c4a.cc
 xn--v42bn2k3nft7m.com
+xn--v4q278f.cc
 xn--v4qu1e2xy.icu
 xn--v52b13ds8x.shop
 xn--v52b19jh8ekzb.icu
@@ -15811,6 +15950,7 @@ xn--vguu44djxw.top
 xn--vguy62b.top
 xn--vh1a.top
 xn--vh3bpo7mra277mxrq.site
+xn--vhq23y.top
 xn--vhq32y55oknb.cc
 xn--vhq36sg6bzuccwet9i2xion6chlmpu0b.online
 xn--vhq3mx83ao8j00jfo0a.vip
@@ -15831,6 +15971,7 @@ xn--viqr5secq70b28bt3m.site
 xn--viqt31k.top
 xn--viqx93a.cc
 xn--viqz5z614c.cc
+xn--visocriptoglobal-gnb.com
 xn--vj1a06x.cc
 xn--vj4b13a60rlug.shop
 xn--vj4b23r.site
@@ -15953,6 +16094,7 @@ xn--w9s982j.vip
 xn--wb4a14m.top
 xn--wbrx0v9snpy3a.cc
 xn--wbs093g.cc
+xn--wbtvfx83aumib70d.top
 xn--wcs23c00cywa.vip
 xn--wcs388ijli.cc
 xn--wcv759a.top
@@ -15971,6 +16113,7 @@ xn--wir-familienglck-wzb.online
 xn--wirbelsulenmedizin-rtb.org
 xn--wiuuyx94aeuig1g.icu
 xn--wjqq7ecb780lexed6v.xyz
+xn--wjqu8e62n28geqf.live
 xn--wjqw17c.top
 xn--wjrx5g.top
 xn--wlq122atzh28oe4i7t0a.vip
@@ -16078,6 +16221,7 @@ xn--xuw2b.cc
 xn--xuw81w.top
 xn--xuwz65g.top
 xn--xxt29n.top
+xn--xys21c.xyz
 xn--xys68a.top
 xn--xyss5yxrvr3o7hj.vip
 xn--y-978a912s.top
@@ -16404,8 +16548,10 @@ yakinikusansui2013.com
 yandex-login.ru
 yandexsecurity.ru
 yanshina-consulting.online
+yard-suite.site
 yardresolver.xyz
 yardsethereum.xyz
+yasmimhsulinks.site
 yasuijapanofficial.site
 ybmxkycylyh300.online
 yc1xiangsui.com.cn
@@ -16499,6 +16645,7 @@ zlsulz.cc
 znodeflow.site
 zo0kxckz.top
 zombiescapsule.xyz
+zomytoconsulting.live
 zoomconsultant.xyz
 zooresult.xyz
 zt3c-consulting.info
